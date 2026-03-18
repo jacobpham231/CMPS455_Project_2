@@ -78,7 +78,7 @@ public class AccessMatrix {
         sim.runThreadedSimulation();
     }
 
-    // Creates random sizes and initializes all matrix/object structures.
+    // this will  Create a random sizes and initializes all matrix/object structures.
     private void initialize() {
         n = randBetween(MIN_SIZE, MAX_SIZE);
         m = randBetween(MIN_SIZE, MAX_SIZE);
@@ -303,4 +303,5 @@ public class AccessMatrix {
 
         System.out.println("[SIMULATION COMPLETE] All worker threads completed.");
     }
+    // End of AccessMatrix class.
 }
